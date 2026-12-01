@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Sorry, I can't make it — I read the agenda, and it turns out I am the agenda.";
+  "Sorry — I double-booked myself with the meeting to plan this meeting, and that one starts first.";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.

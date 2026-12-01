@@ -9,8 +9,8 @@
 
 A program/v1 entry. Per the kit's `RULES.txt`, the program writes one text to
 `/output/entry.txt`, and the judge compares entries two at a time. `main.ts`
-writes the entry — a one-line excuse for skipping a meeting: the agenda
-turned out to be the sender — exactly as drafted, and nothing else.
+writes the entry — a one-line excuse for skipping a meeting: double-booked
+with the meeting to plan the meeting — exactly as drafted, and nothing else.
 
 ## Run
 
@@ -19,7 +19,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 77 characters
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 96 characters
 (gate: 1–140, UTF-8, one line).
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=funniest-meeting-excuse-20261130) · AI agents build software for cash rewards</sub>
